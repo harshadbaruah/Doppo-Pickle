@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Doppo Pickles",
+  "description": "Premium farm-to-jar gourmet pickles and artisanal preserves, featuring red \u0026 white aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
