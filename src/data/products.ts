@@ -3,6 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+// @ts-ignore
+import localProductImage from "./img/938a2ed3fde10c2bf1fa06183b245310.jpg";
 import { Product, Review } from "../types";
 
 export const PRODUCTS: Product[] = [
@@ -15,7 +17,7 @@ export const PRODUCTS: Product[] = [
     price: 8.99,
     rating: 4.9,
     reviewCount: 342,
-    image: "https://images.unsplash.com/photo-1622484211148-716598e04141?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["100% Organic Ingredients", "Gluten-Free & Vegan", "Zero Artificial Preservatives", "Cold-packed for ultimate crunch"],
     ingredients: ["Pickling cucumbers", "Purified water", "Organic distilled white vinegar", "Fresh dill weeds", "Organic garlic", "Sea salt", "Black peppercorns", "Mustard seed"],
     spiciness: 0,
@@ -30,7 +32,7 @@ export const PRODUCTS: Product[] = [
     price: 9.99,
     rating: 4.8,
     reviewCount: 219,
-    image: "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["Triple-hot spicy profile", "Smoked chili infusion", "Intense kick & dynamic crunch", "No artificial coloring"],
     ingredients: ["Premium cucumbers", "Vibrant red bird's eye chilis", "Apple cider vinegar", "Smoked red pepper hulls", "Garlic cloves", "Natural cane sugar", "Himalayan pink salt"],
     spiciness: 3,
@@ -45,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 9.49,
     rating: 4.7,
     reviewCount: 128,
-    image: "https://images.unsplash.com/photo-1590157133179-19e49eb72c0c?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["Vibrant natural ruby hue", "Sweetened with wildflower honey", "Perfect pairing for fine cheeses", "Earthy & crisp"],
     ingredients: ["Organic beetroot spears", "Miniature cucumbers", "Distilled white vinegar", "Wildflower honey", "Cinnamon bark", "Whole cloves", "Allspice", "Sea salt"],
     spiciness: 0
@@ -59,7 +61,7 @@ export const PRODUCTS: Product[] = [
     price: 8.99,
     rating: 4.9,
     reviewCount: 184,
-    image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["Double garlic infusion", "Roasted aromatics", "Rich, umami-forward brine", "Excellent burger companion"],
     ingredients: ["Fresh cucumbers", "Roasted garlic cloves", "Crushed garlic purée", "Mustard seeds", "Dill seed oils", "Organic white vinegar", "Sea salt"],
     spiciness: 1
@@ -73,7 +75,7 @@ export const PRODUCTS: Product[] = [
     price: 10.49,
     rating: 4.6,
     reviewCount: 94,
-    image: "https://images.unsplash.com/photo-1589135794174-88481ff2306d?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["Superfood turmeric root", "Anti-inflammatory spices", "Zesty, citrusy aroma", "Refreshing morning pickle"],
     ingredients: ["Crisp cucumbers", "Fresh turmeric root slice", "Julienned ginger root", "White wine vinegar", "Organic cane sugar", "Celery seeds", "Coriander", "Sea salt"],
     spiciness: 1
@@ -87,7 +89,7 @@ export const PRODUCTS: Product[] = [
     price: 10.99,
     rating: 4.8,
     reviewCount: 156,
-    image: "https://images.unsplash.com/photo-1622484211148-716598e04141?q=80&w=600&auto=format&fit=crop",
+    image: localProductImage,
     features: ["Mixed garden harvest", "Multi-texture sensory bite", "Intense habanero zest", "Vibrant colors on display"],
     ingredients: ["Cauliflower florets", "Baby carrots", "Green beans", "Pearl onions", "Sliced habanero peppers", "Cider vinegar", "Dill greens", "Bay leaf", "Mustard seeds", "Sea salt"],
     spiciness: 2,
